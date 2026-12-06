@@ -1,0 +1,208 @@
+/* ==========================================================================
+   HostelFix Design System Tokens
+   Light: "Sage & Ochre Craft" | Dark: "Basalt & Architectural Sage-Emerald"
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  --font-sans:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Inter", sans-serif;
+
+  /* Surfaces */
+  --bg-canvas: #efece4;
+  --bg-surface: #ece8de;
+  --bg-surface-elevated: #f5f2eb;
+  --bg-input: #f8f5ee;
+  --bg-dark-block: #1c211e;
+  --bg-navbar: #23352d;
+  --bg-table-header-bar: #1c211e;
+  --bg-table-col-header: #d2ccb9;
+  --bg-table-row: #f7f4ec;
+  --bg-table-row-hover: #f0ebe0;
+
+  /* Text */
+  --text-primary: #1c211e;
+  --text-secondary: #5a625d;
+  --text-muted: #6e7570;
+  --text-on-dark: #f4f1ea;
+  --text-on-dark-muted: #b8c3b9;
+  --text-on-accent: #1c1d1a;
+  --text-card-accent-title: #1c211e;
+
+  /* Accents */
+  --accent-primary: #c59341;
+  --accent-primary-hover: #b28233;
+  --accent-secondary: #1c211e;
+  --accent-eyebrow: #b37e28;
+  --accent-link: #a66f19;
+
+  /* Featured Dashboard Card */
+  --featured-card-bg: #c59341;
+  --featured-card-icon-box: #a87b30;
+  --featured-card-icon: #5c4114;
+  --featured-card-text: #1c1d1a;
+  --featured-card-subtext: #3d2c10;
+
+  --secondary-icon-box: #f2e1c2;
+  --secondary-icon: #9e7123;
+
+  /* Borders & Shadows */
+  --border-subtle: #c5c0b3;
+  --border-card: #d2cdc0;
+  --border-table-frame: #d8ac57;
+  --border-dark-block: #313d36;
+  --shadow-card: 0 4px 14px rgba(28, 33, 30, 0.08);
+  --shadow-elevated: 0 12px 32px rgba(28, 33, 30, 0.14);
+
+  /* Status & Semantic Badges */
+  --badge-reported-bg: #f1c6bc;
+  --badge-reported-border: #e09f91;
+  --badge-reported-text: #8b2b1d;
+  --badge-assigned-bg: #fef3c7;
+  --badge-assigned-border: #f59e0b;
+  --badge-assigned-text: #b45309;
+  --badge-progress-bg: #e0f2fe;
+  --badge-progress-border: #0ea5e9;
+  --badge-progress-text: #0369a1;
+  --badge-fixed-bg: #dcfce7;
+  --badge-fixed-border: #22c55e;
+  --badge-fixed-text: #15803d;
+  --badge-closed-bg: #e2e8f0;
+  --badge-closed-border: #94a3b8;
+  --badge-closed-text: #334155;
+  --badge-admin-bg: #ede9fe;
+  --badge-admin-border: #8b5cf6;
+  --badge-admin-text: #5b21b6;
+  --badge-warden-bg: #ccfbf1;
+  --badge-warden-border: #14b8a6;
+  --badge-warden-text: #0f766e;
+  --badge-neutral-bg: #e6e2d8;
+  --badge-neutral-border: #bdb7a8;
+  --badge-neutral-text: #454a46;
+
+  /* Filter Chips */
+  --chip-active-bg: #d1e6d0;
+  --chip-active-border: #6ea370;
+  --chip-active-text: #1e4b22;
+
+  /* Alerts / Feedback */
+  --danger: #b42318;
+  --danger-bg: #fef3f2;
+  --danger-border: #fecdca;
+  --success: #1b6b3a;
+  --success-bg: #ecfdf3;
+  --success-border: #abefc6;
+  --warning: #b54708;
+  --warning-bg: #fffaeb;
+  --warning-border: #fedf89;
+
+  /* Heat-map intensity scale (Light: pale cream -> deep ochre) */
+  --heat-1-bg: #f4ebd8;
+  --heat-1-text: #1c211e;
+  --heat-2-bg: #ead5a8;
+  --heat-2-text: #1c211e;
+  --heat-3-bg: #dcba77;
+  --heat-3-text: #1c211e;
+  --heat-4-bg: #c59341;
+  --heat-4-text: #1c1d1a;
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #141517;
+  --bg-surface: #181a1d;
+  --bg-surface-elevated: #202327;
+  --bg-input: #1d2025;
+  --bg-dark-block: #0e0f11;
+  --bg-navbar: #0e0f11;
+  --bg-table-header-bar: #0b0c0e;
+  --bg-table-col-header: #2a2e34;
+  --bg-table-row: #1a1d21;
+  --bg-table-row-hover: #22262c;
+
+  --text-primary: #f4f1ea;
+  --text-secondary: #a8adb8;
+  --text-muted: #848b97;
+  --text-on-dark: #f4f1ea;
+  --text-on-dark-muted: #9ea3ae;
+  --text-on-accent: #ffffff;
+  --text-card-accent-title: #e5a93c;
+
+  --accent-primary: #3b7d59;
+  --accent-primary-hover: #49946b;
+  --accent-secondary: #22252a;
+  --accent-eyebrow: #e5a93c;
+  --accent-link: #4fb286;
+
+  --featured-card-bg: #2e7850;
+  --featured-card-icon-box: #225c3c;
+  --featured-card-icon: #0e2e1d;
+  --featured-card-text: #ffffff;
+  --featured-card-subtext: #d7efe1;
+
+  --secondary-icon-box: #1c352a;
+  --secondary-icon: #4fb286;
+
+  --border-subtle: #2e3238;
+  --border-card: #2a2e34;
+  --border-table-frame: #b88b3a;
+  --border-dark-block: #2e3238;
+  --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 16px 40px rgba(0, 0, 0, 0.5);
+
+  --badge-reported-bg: #43302f;
+  --badge-reported-border: #7f403d;
+  --badge-reported-text: #f08a78;
+  --badge-assigned-bg: rgba(245, 158, 11, 0.18);
+  --badge-assigned-border: rgba(245, 158, 11, 0.48);
+  --badge-assigned-text: #fbbf24;
+  --badge-progress-bg: rgba(56, 189, 248, 0.18);
+  --badge-progress-border: rgba(56, 189, 248, 0.45);
+  --badge-progress-text: #38bdf8;
+  --badge-fixed-bg: rgba(34, 197, 94, 0.18);
+  --badge-fixed-border: rgba(34, 197, 94, 0.48);
+  --badge-fixed-text: #4ade80;
+  --badge-closed-bg: rgba(148, 163, 184, 0.18);
+  --badge-closed-border: rgba(148, 163, 184, 0.4);
+  --badge-closed-text: #cbd5e1;
+  --badge-admin-bg: rgba(167, 139, 250, 0.18);
+  --badge-admin-border: rgba(167, 139, 250, 0.44);
+  --badge-admin-text: #c4b5fd;
+  --badge-warden-bg: rgba(45, 212, 191, 0.16);
+  --badge-warden-border: rgba(45, 212, 191, 0.42);
+  --badge-warden-text: #5eead4;
+  --badge-neutral-bg: #2a2e34;
+  --badge-neutral-border: #404650;
+  --badge-neutral-text: #c2c7d0;
+
+  --chip-active-bg: #1d422f;
+  --chip-active-border: #4fb286;
+  --chip-active-text: #9ee0b8;
+
+  --danger: #f07167;
+  --danger-bg: #331e1e;
+  --danger-border: #633331;
+  --success: #52c48c;
+  --success-bg: #143324;
+  --success-border: #266045;
+  --warning: #f5b942;
+  --warning-bg: #332714;
+  --warning-border: #664c1f;
+
+  /* Heat-map intensity scale (Dark: basalt -> vibrant sage emerald) */
+  --heat-1-bg: #1f2d27;
+  --heat-1-text: #e5a93c;
+  --heat-2-bg: #234936;
+  --heat-2-text: #e5a93c;
+  --heat-3-bg: #2b6a49;
+  --heat-3-text: #f4f1ea;
+  --heat-4-bg: #3b8d60;
+  --heat-4-text: #ffffff;
+}
